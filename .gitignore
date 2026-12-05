@@ -1,0 +1,20 @@
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/coverage/
+*.tsbuildinfo
+
+# Local secrets and environment overrides
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local development output
+**/dev.log
+**/dev-error.log
+.vscode/
+tmp/
+
+# Nested backend repository metadata; deploy the project from the root repo
+backendtemplet/.git/
+backendtemplet/.git-deploy-preserve/
